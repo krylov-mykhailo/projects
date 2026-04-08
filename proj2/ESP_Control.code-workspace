@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../ESP_Control"
+		},
+		{
+			"name": "proj2",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
